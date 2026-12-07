@@ -56,7 +56,7 @@ Authentication| JWT
 Development Tools| VS Code, Git, GitHub
 
 Project Structure
-
+```
 local-services-platform/
 │
 ├── backend/
@@ -77,6 +77,7 @@ local-services-platform/
 │
 ├── .gitignore
 └── README.md
+```
 
 Note: This structure highlights the main project components.
 
